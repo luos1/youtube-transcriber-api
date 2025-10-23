@@ -4,6 +4,29 @@ Youtube's official API currently does not support fetching of a video's transcri
 
 [![codecov](https://codecov.io/gh/mongj/youtube-transcriber-api/graph/badge.svg?token=T0DMUA1MD7)](https://codecov.io/gh/mongj/youtube-transcriber-api)
 
+## Quick Start
+
+### Installation
+
+```bash
+pip install -r requirements.txt
+```
+
+### Running Locally
+
+```bash
+python run.py
+```
+
+The API will be available at `http://localhost:5000`
+
+### Running Tests
+
+```bash
+pip install pytest
+python -m pytest tests/
+```
+
 ## API Endpoints
 
 Note: All language codes used should follow the **[ISO 639-1](https://www.w3schools.com/tags/ref_language_codes.asp)** standard (case-sensitive)
